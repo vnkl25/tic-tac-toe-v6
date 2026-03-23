@@ -4,12 +4,12 @@ import { getFirestore, connectFirestoreEmulator  } from "firebase/firestore";
 import { getStorage, connectStorageEmulator } from "firebase/storage";
 
 const firebaseConfig = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyAs3fNrd83VVbH4tYjwAZkWA_xcDlAzaHs",
+  authDomain: "tic-tac-toe-v6.firebaseapp.com",
+  projectId: "tic-tac-toe-v6",
+  storageBucket: "tic-tac-toe-v6.firebasestorage.app",
+  messagingSenderId: "669749496118",
+  appId: "1:669749496118:web:3072ecaf9368c456af4b97"
 };
 
 const app = initializeApp(firebaseConfig);
